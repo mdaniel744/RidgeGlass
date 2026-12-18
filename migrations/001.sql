@@ -1,0 +1,14 @@
+PRAGMA journal_mode=WAL;
+PRAGMA busy_timeout=6000;
+PRAGMA foreign_keys=ON;
+CREATE TABLE IF NOT EXISTS records(kind TEXT NOT NULL,id TEXT NOT NULL,data TEXT NOT NULL CHECK(json_valid(data)),PRIMARY KEY(kind,id));
+CREATE UNIQUE INDEX IF NOT EXISTS product_slug ON records(json_extract(data,'$.slug')) WHERE kind='product';
+CREATE TABLE IF NOT EXISTS orders(id TEXT PRIMARY KEY, owner TEXT NOT NULL, attempt TEXT NOT NULL, snapshot TEXT NOT NULL CHECK(json_valid(snapshot)), status TEXT NOT NULL, tracking TEXT NOT NULL DEFAULT '', UNIQUE(owner,attempt));
+CREATE TRIGGER IF NOT EXISTS freeze BEFORE UPDATE OF snapshot ON orders BEGIN SELECT RAISE(ABORT,'Immutable order'); END;
+CREATE TABLE IF NOT EXISTS customers(id TEXT PRIMARY KEY,email TEXT UNIQUE NOT NULL,hash TEXT NOT NULL,role TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS sessions(id TEXT PRIMARY KEY, owner TEXT NOT NULL,expires INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS grants(owner TEXT,id TEXT REFERENCES orders(id),PRIMARY KEY(owner,id));
+CREATE TABLE IF NOT EXISTS events(seq INTEGER PRIMARY KEY,at TEXT DEFAULT CURRENT_TIMESTAMP,actor TEXT,action TEXT,subject TEXT,reason TEXT);
+CREATE TABLE IF NOT EXISTS limits(bucket TEXT PRIMARY KEY, n INTEGER, expires INTEGER);
+CREATE TABLE IF NOT EXISTS reviews(id TEXT PRIMARY KEY, sku TEXT NOT NULL, source TEXT NOT NULL, body TEXT NOT NULL, verified_at TEXT, published INTEGER DEFAULT 0 CHECK(published=0 OR verified_at IS NOT NULL));
+PRAGMA user_version=1;

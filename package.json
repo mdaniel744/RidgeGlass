@@ -1,0 +1,44 @@
+{
+  "name": "ridgeglass",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "next dev --webpack -H 127.0.0.1 -p 4537",
+    "build": "next build --webpack",
+    "start": "next start -H 127.0.0.1 -p 4537",
+    "seed": "tsx scripts/setup.ts",
+    "admin": "tsx scripts/setup.ts admin",
+    "lint": "eslint app lib components scripts tests",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:browser": "node tests/browser.mjs",
+    "test:navigation": "node tests/navigation.mjs",
+    "inspect": "node tests/view.mjs",
+    "check:launch": "tsx scripts/launch-check.ts"
+  },
+  "dependencies": {
+    "iron-webcrypto": "1.2.1",
+    "lucide-react": "1.16.0",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "sharp": "0.35.6",
+    "zod": "4.6.7",
+    "bcryptjs": "2.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.6",
+    "prettier": "3.9.10",
+    "puppeteer-core": "25.8.0",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "@types/bcryptjs": "2.4.6"
+  }
+}

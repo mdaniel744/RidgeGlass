@@ -1,0 +1,820 @@
+@media (max-width: 1190px) {
+  .wrap {
+    width: 92%;
+  }
+  .top {
+    gap: 36px;
+  }
+  .hero {
+    height: 390px;
+  }
+  .hero picture img {
+    object-position: 63% center;
+  }
+  .departments {
+    gap: 13px;
+  }
+  .departments a {
+    font-size: 14px;
+  }
+  .catalog .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .catalog {
+    grid-template-columns: 185px minmax(0, 1fr);
+    gap: 25px;
+  }
+  .thumbs img {
+    width: 55px;
+  }
+  .cartline {
+    gap: 10px;
+  }
+  .two {
+    gap: 3%;
+  }
+  .pdp {
+    gap: 4%;
+  }
+}
+@media (max-width: 990px) {
+  .desktop {
+    display: none;
+  }
+  .top {
+    gap: 20px;
+    height: 78px;
+  }
+  .mobile {
+    display: inline-flex;
+  }
+  .logo span {
+    font-size: 24px;
+  }
+  .logo svg {
+    width: 37px;
+  }
+  .logo b {
+    font-size: 9px;
+  }
+  .actions {
+    gap: 18px;
+  }
+  .actions > a,
+  .actions > button {
+    font-size: 0;
+    gap: 0;
+  }
+  .actions a:first-child {
+    display: none;
+  }
+  .search > input[type="text"] {
+    font-size: 13px;
+  }
+  .hero {
+    height: 365px;
+  }
+  .hero h1 {
+    font-size: 47px;
+  }
+  .hero p {
+    font-size: 15px;
+  }
+  .hero .btn {
+    padding: 11px 15px;
+    font-size: 13px;
+  }
+  .hero .row {
+    gap: 10px;
+  }
+  .hero picture img {
+    object-position: 80% center;
+  }
+  .hero:after {
+    background: linear-gradient(90deg, #041917a1, transparent 78%);
+  }
+  .eyebrow {
+    font-size: 11px;
+  }
+  .departments {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 24px;
+  }
+  .departments a > div,
+  .departments img {
+    height: 155px;
+    max-height: 155px;
+  }
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px 15px;
+  }
+  .catalog {
+    display: block;
+  }
+  .catalog > aside {
+    display: none;
+  }
+  .page {
+    padding-top: 26px;
+  }
+  .catalog .results select {
+    max-width: 40%;
+  }
+  .split {
+    gap: 4%;
+  }
+  .fov {
+    padding: 20px;
+  }
+  .bar {
+    gap: 8px;
+  }
+  .bar a {
+    font-size: 13px;
+  }
+  .findrow {
+    grid-template-columns: 1fr 1fr;
+  }
+  .findrow > small {
+    display: none;
+  }
+  .brands a {
+    font-size: 18px;
+  }
+  .brands h2 {
+    font-size: 24px;
+  }
+  .foot {
+    gap: 18px;
+  }
+  .pdp {
+    grid-template-columns: 1fr 1.1fr;
+  }
+  .summary p {
+    font-size: 14px;
+  }
+  .two {
+    grid-template-columns: 1fr 1fr;
+  }
+  .summarybox {
+    padding: 18px;
+  }
+  .cardfoot {
+    flex-wrap: wrap;
+  }
+  .actions {
+    padding-right: 9px;
+  }
+  .part {
+    font-size: 14px;
+  }
+  .part img {
+    width: 48px;
+    height: 48px;
+  }
+  .thumbs small {
+    margin-left: 0;
+  }
+  .pair {
+    display: block;
+  }
+  .comphead,
+  .compRow > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hidePair {
+    display: none;
+  }
+  .comphead a {
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  .two {
+    display: block;
+  }
+  .summarybox {
+    margin-top: 18px;
+  }
+  .split {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .actions a:nth-child(3) {
+    display: none;
+  }
+  .hero picture img {
+    object-position: 62% center;
+  }
+  .logo span {
+    font-size: 22px;
+  }
+  .top {
+    gap: 14px;
+  }
+  .grid,
+  .catalog .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .brands {
+    flex-wrap: wrap;
+  }
+  .brands h2 {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .guideLinks {
+    grid-template-columns: 1fr;
+  }
+  .guideLinks a {
+    font-size: 16px;
+  }
+  .foot {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  .legal {
+    flex-direction: column;
+    align-items: start;
+  }
+  .legal a {
+    margin: 0 14px 0 0;
+  }
+}
+@media (max-width: 680px) {
+  .wrap {
+    width: 91%;
+  }
+  .utility > .wrap {
+    height: 31px;
+  }
+  .utility {
+    font-size: 11px;
+  }
+  .utility > div > div {
+    gap: 0;
+  }
+  .utility a {
+    display: none;
+  }
+  .private {
+    padding-left: 0;
+    border-left: none;
+  }
+  .utility span {
+    gap: 6px;
+  }
+  .utility svg {
+    width: 14px;
+  }
+  .top {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 4px 8px;
+    height: auto;
+    padding: 8px 0 12px;
+  }
+  .top > .icon {
+    margin-left: -8px;
+  }
+  .logo {
+    gap: 6px;
+  }
+  .logo svg {
+    width: 33px;
+    height: 33px;
+  }
+  .logo span {
+    font-size: 22px;
+    letter-spacing: -1px;
+  }
+  .logo b {
+    margin: 3px 0 0 2px;
+    font-size: 8px;
+    letter-spacing: 4px;
+  }
+  .actions {
+    justify-content: end;
+    gap: 16px;
+  }
+  .actions svg {
+    width: 21px;
+    height: 21px;
+  }
+  .actions b {
+    min-width: 15px;
+    height: 15px;
+    font-size: 9px;
+    right: -10px;
+    top: -5px;
+  }
+  .search {
+    grid-column: 1/-1;
+    grid-row: 2;
+    height: 40px;
+    margin-top: 5px;
+  }
+  .search > button {
+    width: 40px;
+  }
+  .search > input[type="text"] {
+    font-size: 13px;
+  }
+  .suggest {
+    top: 105%;
+    padding: 10px;
+  }
+  .suggest a {
+    font-size: 13px;
+  }
+  .hero {
+    height: clamp(438px, 116vw, 490px);
+    background: #0b2420;
+  }
+  .hero picture {
+    height: 65%;
+    top: 0;
+  }
+  .hero picture img {
+    object-position: 57% 45%;
+    object-fit: cover;
+  }
+  .hero:after {
+    background: linear-gradient(
+      0deg,
+      #0b2420 35%,
+      #0b2420e8 41%,
+      transparent 63%
+    );
+  }
+  .hero > .wrap {
+    align-items: end;
+    padding-bottom: 26px;
+  }
+  .heroText {
+    width: 100%;
+  }
+  .hero h1 {
+    font-size: clamp(38px, 10.2vw, 46px);
+    margin: 11px 0 10px;
+    letter-spacing: -0.042em;
+  }
+  .hero p {
+    font-size: 14px;
+    margin-bottom: 17px;
+  }
+  .hero .btn {
+    min-height: 44px;
+    padding: 10px 8px;
+    font-size: 12px;
+    gap: 6px;
+  }
+  .hero .btn svg {
+    width: 15px;
+  }
+  .hero .row {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 8px;
+  }
+  .eyebrow {
+    font-size: 10px;
+    gap: 8px;
+  }
+  .eyebrow:before {
+    width: 23px;
+    height: 2px;
+  }
+  .hotspot {
+    display: none;
+  }
+  h2 {
+    font-size: 24px;
+  }
+  h1 {
+    font-size: 31px;
+    margin-bottom: 18px;
+  }
+  .heading {
+    margin-bottom: 17px;
+    align-items: baseline;
+  }
+  .heading a {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .heading a svg {
+    width: 15px;
+  }
+  .categories {
+    padding: 26px 0 30px;
+  }
+  .departments {
+    gap: 20px 9px;
+  }
+  .departments a > div,
+  .departments img {
+    height: 26vw;
+    max-height: 140px;
+  }
+  .departments img {
+    padding: 9px;
+  }
+  .departments a:nth-child(2) img,
+  .departments a:nth-child(5) img {
+    padding: 5px;
+  }
+  .departments a > div {
+    margin-bottom: 7px;
+  }
+  .departments a {
+    font-size: 12px;
+    line-height: 1.2;
+  }
+  .departments svg {
+    display: none;
+  }
+  .section,
+  .compareHome {
+    padding: 30px 0;
+  }
+  .compareHome h2 {
+    font-size: 30px;
+  }
+  .finder {
+    padding: 18px;
+  }
+  .finder.compact h2 {
+    font-size: 21px;
+  }
+  .findrow {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .guideLinks a {
+    gap: 12px;
+  }
+  .brands {
+    padding-bottom: 32px;
+  }
+  .brands a {
+    font-size: 15px;
+  }
+  .brands svg {
+    display: none;
+  }
+  .foot {
+    padding: 34px 0 18px;
+  }
+  .foot > div:first-child {
+    grid-column: span 2;
+  }
+  .foot > div:last-child {
+    grid-column: span 2;
+  }
+  .legal {
+    font-size: 12px;
+  }
+  .grid,
+  .catalog .grid {
+    gap: 22px 12px;
+  }
+  .card .pic {
+    aspect-ratio: 1;
+  }
+  .card .pic a {
+    padding: 12%;
+  }
+  .card .heart {
+    width: 30px;
+    height: 30px;
+    top: 3px;
+    right: 3px;
+  }
+  .card .heart svg {
+    width: 17px;
+  }
+  .card h3,
+  .catalog .card h3 {
+    font-size: 15px;
+    line-height: 1.25;
+  }
+  .cardinfo {
+    padding: 11px 0;
+  }
+  .card .kicker {
+    font-size: 10px;
+  }
+  .card small,
+  .card .stock {
+    font-size: 11.5px;
+  }
+  .cardprice {
+    font-size: 17px;
+  }
+  .cardfoot,
+  .cardfoot a {
+    font-size: 12px;
+  }
+  .cardfoot button {
+    min-height: 30px;
+    gap: 4px;
+  }
+  .cardfoot {
+    padding: 3px 0;
+  }
+  .cardfoot svg {
+    width: 14px;
+  }
+  .cardfoot a {
+    width: 100%;
+  }
+  .page {
+    padding: 22px 0 45px;
+  }
+  .crumb {
+    font-size: 12px;
+    margin-bottom: 18px;
+    gap: 5px;
+  }
+  .pillrow {
+    flex-wrap: nowrap;
+    overflow: auto;
+    margin: 16px -4vw;
+    padding: 2px 4vw 8px;
+  }
+  .pillrow > * {
+    flex: none;
+  }
+  .results {
+    font-size: 13px;
+  }
+  .results select,
+  .results .linebtn {
+    font-size: 12px;
+    padding: 8px;
+  }
+  .catalog {
+    margin-top: 10px;
+  }
+  .article p {
+    font-size: 15px;
+  }
+  .pdp {
+    display: block;
+    padding-bottom: 26px;
+  }
+  .gallery {
+    position: static;
+  }
+  .stage .mainshot {
+    height: 72vw;
+    max-height: 398px;
+    padding: 8%;
+  }
+  .next,
+  .prev {
+    height: 32px;
+    width: 32px;
+  }
+  .next {
+    right: 6px;
+  }
+  .prev {
+    left: 6px;
+  }
+  .thumbs {
+    margin: 10px 0;
+    gap: 8px;
+  }
+  .thumbs img {
+    width: 43px;
+  }
+  .thumbs small {
+    font-size: 11px;
+    margin-left: auto;
+  }
+  .summary h1 {
+    font-size: 27px;
+  }
+  .summary p {
+    margin: 12px 0;
+  }
+  .buyprice strong {
+    font-size: 25px;
+  }
+  .summary .models {
+    margin-bottom: 14px;
+  }
+  .models a {
+    padding: 9px;
+    font-size: 12px;
+  }
+  .mobilebuy {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 16;
+    background: white;
+    box-shadow: 0 -2px 12px #0c25171a;
+    padding: 10px 4.5% calc(10px + env(safe-area-inset-bottom));
+    font-size: 19px;
+  }
+  .mobilebuy .btn {
+    font-size: 14px;
+    height: auto;
+    min-height: 45px;
+    padding: 10px;
+  }
+  .productpage:has(.mobilebuy) ~ footer {
+    padding-bottom: 75px;
+  }
+  .productpage:has(.mobilebuy) ~ .tray,
+  .productpage:has(.mobilebuy) ~ .toast {
+    bottom: 80px;
+  }
+  .service {
+    font-size: 13px;
+  }
+  .part {
+    gap: 9px;
+  }
+  .part small {
+    font-size: 12px;
+  }
+  .part label {
+    font-size: 13px;
+  }
+  .info {
+    gap: 32px;
+  }
+  .spec {
+    font-size: 13px;
+  }
+  .spec b {
+    max-width: 48%;
+  }
+  .spec small {
+    font-size: 11px;
+  }
+  .cartline {
+    font-size: 13px;
+  }
+  .cartline > a {
+    width: 18%;
+  }
+  .checkout .fields,
+  .admin .fields {
+    gap: 14px 10px;
+  }
+  .checkout .fields input,
+  .checkout select {
+    font-size: 16px;
+  }
+  .summarybox {
+    padding: 15px;
+  }
+  .summarybox.plain {
+    padding: 0;
+  }
+  .checkout .summarybox {
+    margin-top: 28px;
+  }
+  .toast {
+    width: 92%;
+    font-size: 14px;
+  }
+  .tray {
+    font-size: 13px;
+    bottom: 10px;
+  }
+  .comphead {
+    top: 31px;
+  }
+  .comphead > div {
+    padding: 11px;
+  }
+  .comphead img {
+    width: 75px;
+    height: 64px;
+  }
+  .compRow span {
+    font-size: 15px;
+    padding: 0 10px;
+  }
+  .compRow h3 {
+    padding-left: 10px;
+  }
+  .order {
+    padding: 15px;
+  }
+  .order > .between {
+    flex-wrap: wrap;
+  }
+  .order .between strong {
+    font-size: 13px;
+  }
+  .admin .spec span {
+    width: 100%;
+  }
+  dialog > div {
+    padding: 0 17px 20px;
+  }
+  .dialogTitle h2 {
+    font-size: 22px;
+  }
+}
+@media (max-width: 390px) {
+  .heading h2 {
+    font-size: 21px;
+  }
+  .hero .row .btn {
+    font-size: 11.5px;
+  }
+  .departments a {
+    font-size: 11px;
+  }
+  .utility {
+    font-size: 10px;
+  }
+  .hero p {
+    font-size: 13px;
+  }
+  .finder .row {
+    gap: 9px;
+  }
+  .search > input[type="text"] {
+    font-size: 12px;
+  }
+}
+@media (min-width: 681px) and (max-width: 850px) {
+  .hero {
+    height: 330px;
+  }
+  .hero h1 {
+    font-size: 44px;
+  }
+  .hero picture img {
+    object-position: 81% center;
+  }
+  .hero .btn {
+    padding: 10px;
+    font-size: 12px;
+  }
+  .hero p {
+    font-size: 14px;
+  }
+  .hotspot {
+    bottom: 14px;
+  }
+  .hero .eyebrow {
+    font-size: 10px;
+  }
+  .hero .row {
+    gap: 8px;
+  }
+  .hero h1 {
+    margin: 12px 0;
+  }
+  .hero p {
+    margin-bottom: 19px;
+  }
+}
+@media (max-width: 680px) {
+  .heading:has(> h1) {
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .heading:has(> h1) > .link {
+    font-size: 13px;
+  }
+  .mobilebuy {
+    z-index: 15;
+  }
+  .comphead {
+    top: 30px;
+  }
+  .productpage {
+    padding-bottom: 85px;
+  }
+  .tray {
+    max-width: 90vw;
+  }
+  .comphead button {
+    padding: 6px;
+  }
+  .sticky {
+    scroll-margin-bottom: 100px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
